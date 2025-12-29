@@ -1,0 +1,8 @@
+// TMDB API Configuration
+// Copy this file to api.js and add your API key
+// DO NOT commit api.js to GitHub - it's in .gitignore
+
+export const TMDB_API_KEY = 'YOUR_API_KEY_HERE';
+export const TMDB_BASE_URL = 'https://api.themoviedb.org/3';
+export const TMDB_IMAGE_BASE_URL = 'https://image.tmdb.org/t/p/w500';
+
